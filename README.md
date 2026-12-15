@@ -71,3 +71,4 @@ jahis-coffee-forecasting/
 ├── requirements.txt                  # Daftar dependensi library Python
 ├── .gitignore                        # Pengecualian file cache & virtual environment
 └── README.md                         # Dokumentasi proyek# jahis-coffee-forecasting
+# jahis-coffee-forecasting
