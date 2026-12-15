@@ -1,0 +1,1099 @@
+date,menu_name,category,qty_sold
+2026-06-01,Supresso,Coffee,44
+2026-06-01,Creamy Aren Latte,Coffee,37
+2026-06-01,Americano,Coffee,33
+2026-06-01,Sea Salt,Coffee,32
+2026-06-01,Coklat,Non-Coffee,21
+2026-06-01,Matcha Latte,Non-Coffee,19
+2026-06-02,Supresso,Coffee,47
+2026-06-02,Creamy Aren Latte,Coffee,40
+2026-06-02,Americano,Coffee,29
+2026-06-02,Sea Salt,Coffee,28
+2026-06-02,Coklat,Non-Coffee,20
+2026-06-02,Matcha Latte,Non-Coffee,18
+2026-06-03,Supresso,Coffee,43
+2026-06-03,Creamy Aren Latte,Coffee,31
+2026-06-03,Americano,Coffee,25
+2026-06-03,Sea Salt,Coffee,24
+2026-06-03,Coklat,Non-Coffee,18
+2026-06-03,Matcha Latte,Non-Coffee,21
+2026-06-04,Supresso,Coffee,39
+2026-06-04,Creamy Aren Latte,Coffee,33
+2026-06-04,Americano,Coffee,36
+2026-06-04,Sea Salt,Coffee,26
+2026-06-04,Coklat,Non-Coffee,22
+2026-06-04,Matcha Latte,Non-Coffee,15
+2026-06-05,Supresso,Coffee,40
+2026-06-05,Creamy Aren Latte,Coffee,38
+2026-06-05,Americano,Coffee,27
+2026-06-05,Sea Salt,Coffee,28
+2026-06-05,Coklat,Non-Coffee,20
+2026-06-05,Matcha Latte,Non-Coffee,19
+2026-06-06,Supresso,Coffee,25
+2026-06-06,Creamy Aren Latte,Coffee,31
+2026-06-06,Americano,Coffee,20
+2026-06-06,Sea Salt,Coffee,14
+2026-06-06,Coklat,Non-Coffee,17
+2026-06-06,Matcha Latte,Non-Coffee,9
+2026-06-07,Supresso,Coffee,28
+2026-06-07,Creamy Aren Latte,Coffee,18
+2026-06-07,Americano,Coffee,16
+2026-06-07,Sea Salt,Coffee,18
+2026-06-07,Coklat,Non-Coffee,17
+2026-06-07,Matcha Latte,Non-Coffee,14
+2026-06-08,Supresso,Coffee,42
+2026-06-08,Creamy Aren Latte,Coffee,37
+2026-06-08,Americano,Coffee,26
+2026-06-08,Sea Salt,Coffee,24
+2026-06-08,Coklat,Non-Coffee,21
+2026-06-08,Matcha Latte,Non-Coffee,24
+2026-06-09,Supresso,Coffee,43
+2026-06-09,Creamy Aren Latte,Coffee,31
+2026-06-09,Americano,Coffee,32
+2026-06-09,Sea Salt,Coffee,25
+2026-06-09,Coklat,Non-Coffee,20
+2026-06-09,Matcha Latte,Non-Coffee,22
+2026-06-10,Supresso,Coffee,46
+2026-06-10,Creamy Aren Latte,Coffee,41
+2026-06-10,Americano,Coffee,28
+2026-06-10,Sea Salt,Coffee,26
+2026-06-10,Coklat,Non-Coffee,23
+2026-06-10,Matcha Latte,Non-Coffee,23
+2026-06-11,Supresso,Coffee,40
+2026-06-11,Creamy Aren Latte,Coffee,37
+2026-06-11,Americano,Coffee,27
+2026-06-11,Sea Salt,Coffee,22
+2026-06-11,Coklat,Non-Coffee,25
+2026-06-11,Matcha Latte,Non-Coffee,25
+2026-06-12,Supresso,Coffee,42
+2026-06-12,Creamy Aren Latte,Coffee,41
+2026-06-12,Americano,Coffee,32
+2026-06-12,Sea Salt,Coffee,24
+2026-06-12,Coklat,Non-Coffee,23
+2026-06-12,Matcha Latte,Non-Coffee,25
+2026-06-13,Supresso,Coffee,27
+2026-06-13,Creamy Aren Latte,Coffee,30
+2026-06-13,Americano,Coffee,11
+2026-06-13,Sea Salt,Coffee,20
+2026-06-13,Coklat,Non-Coffee,15
+2026-06-13,Matcha Latte,Non-Coffee,12
+2026-06-14,Supresso,Coffee,28
+2026-06-14,Creamy Aren Latte,Coffee,18
+2026-06-14,Americano,Coffee,20
+2026-06-14,Sea Salt,Coffee,19
+2026-06-14,Coklat,Non-Coffee,20
+2026-06-14,Matcha Latte,Non-Coffee,11
+2026-06-15,Supresso,Coffee,39
+2026-06-15,Creamy Aren Latte,Coffee,36
+2026-06-15,Americano,Coffee,34
+2026-06-15,Sea Salt,Coffee,28
+2026-06-15,Coklat,Non-Coffee,20
+2026-06-15,Matcha Latte,Non-Coffee,22
+2026-06-16,Supresso,Coffee,43
+2026-06-16,Creamy Aren Latte,Coffee,41
+2026-06-16,Americano,Coffee,29
+2026-06-16,Sea Salt,Coffee,26
+2026-06-16,Coklat,Non-Coffee,21
+2026-06-16,Matcha Latte,Non-Coffee,15
+2026-06-17,Supresso,Coffee,43
+2026-06-17,Creamy Aren Latte,Coffee,39
+2026-06-17,Americano,Coffee,31
+2026-06-17,Sea Salt,Coffee,26
+2026-06-17,Coklat,Non-Coffee,17
+2026-06-17,Matcha Latte,Non-Coffee,19
+2026-06-18,Supresso,Coffee,41
+2026-06-18,Creamy Aren Latte,Coffee,35
+2026-06-18,Americano,Coffee,31
+2026-06-18,Sea Salt,Coffee,28
+2026-06-18,Coklat,Non-Coffee,29
+2026-06-18,Matcha Latte,Non-Coffee,21
+2026-06-19,Supresso,Coffee,43
+2026-06-19,Creamy Aren Latte,Coffee,38
+2026-06-19,Americano,Coffee,25
+2026-06-19,Sea Salt,Coffee,27
+2026-06-19,Coklat,Non-Coffee,23
+2026-06-19,Matcha Latte,Non-Coffee,29
+2026-06-20,Supresso,Coffee,27
+2026-06-20,Creamy Aren Latte,Coffee,26
+2026-06-20,Americano,Coffee,20
+2026-06-20,Sea Salt,Coffee,13
+2026-06-20,Coklat,Non-Coffee,19
+2026-06-20,Matcha Latte,Non-Coffee,16
+2026-06-21,Supresso,Coffee,31
+2026-06-21,Creamy Aren Latte,Coffee,22
+2026-06-21,Americano,Coffee,25
+2026-06-21,Sea Salt,Coffee,13
+2026-06-21,Coklat,Non-Coffee,17
+2026-06-21,Matcha Latte,Non-Coffee,21
+2026-06-22,Supresso,Coffee,39
+2026-06-22,Creamy Aren Latte,Coffee,36
+2026-06-22,Americano,Coffee,32
+2026-06-22,Sea Salt,Coffee,25
+2026-06-22,Coklat,Non-Coffee,17
+2026-06-22,Matcha Latte,Non-Coffee,20
+2026-06-23,Supresso,Coffee,39
+2026-06-23,Creamy Aren Latte,Coffee,40
+2026-06-23,Americano,Coffee,28
+2026-06-23,Sea Salt,Coffee,32
+2026-06-23,Coklat,Non-Coffee,20
+2026-06-23,Matcha Latte,Non-Coffee,19
+2026-06-24,Supresso,Coffee,45
+2026-06-24,Creamy Aren Latte,Coffee,34
+2026-06-24,Americano,Coffee,32
+2026-06-24,Sea Salt,Coffee,31
+2026-06-24,Coklat,Non-Coffee,17
+2026-06-24,Matcha Latte,Non-Coffee,21
+2026-06-25,Supresso,Coffee,44
+2026-06-25,Creamy Aren Latte,Coffee,41
+2026-06-25,Americano,Coffee,27
+2026-06-25,Sea Salt,Coffee,22
+2026-06-25,Coklat,Non-Coffee,24
+2026-06-25,Matcha Latte,Non-Coffee,21
+2026-06-26,Supresso,Coffee,44
+2026-06-26,Creamy Aren Latte,Coffee,39
+2026-06-26,Americano,Coffee,29
+2026-06-26,Sea Salt,Coffee,28
+2026-06-26,Coklat,Non-Coffee,23
+2026-06-26,Matcha Latte,Non-Coffee,18
+2026-06-27,Supresso,Coffee,34
+2026-06-27,Creamy Aren Latte,Coffee,27
+2026-06-27,Americano,Coffee,16
+2026-06-27,Sea Salt,Coffee,20
+2026-06-27,Coklat,Non-Coffee,11
+2026-06-27,Matcha Latte,Non-Coffee,16
+2026-06-28,Supresso,Coffee,32
+2026-06-28,Creamy Aren Latte,Coffee,22
+2026-06-28,Americano,Coffee,24
+2026-06-28,Sea Salt,Coffee,19
+2026-06-28,Coklat,Non-Coffee,18
+2026-06-28,Matcha Latte,Non-Coffee,20
+2026-06-29,Supresso,Coffee,42
+2026-06-29,Creamy Aren Latte,Coffee,36
+2026-06-29,Americano,Coffee,28
+2026-06-29,Sea Salt,Coffee,24
+2026-06-29,Coklat,Non-Coffee,22
+2026-06-29,Matcha Latte,Non-Coffee,21
+2026-06-30,Supresso,Coffee,44
+2026-06-30,Creamy Aren Latte,Coffee,41
+2026-06-30,Americano,Coffee,32
+2026-06-30,Sea Salt,Coffee,32
+2026-06-30,Coklat,Non-Coffee,22
+2026-06-30,Matcha Latte,Non-Coffee,30
+2026-07-01,Supresso,Coffee,45
+2026-07-01,Creamy Aren Latte,Coffee,35
+2026-07-01,Americano,Coffee,28
+2026-07-01,Sea Salt,Coffee,29
+2026-07-01,Coklat,Non-Coffee,22
+2026-07-01,Matcha Latte,Non-Coffee,23
+2026-07-02,Supresso,Coffee,44
+2026-07-02,Creamy Aren Latte,Coffee,38
+2026-07-02,Americano,Coffee,29
+2026-07-02,Sea Salt,Coffee,22
+2026-07-02,Coklat,Non-Coffee,21
+2026-07-02,Matcha Latte,Non-Coffee,23
+2026-07-03,Supresso,Coffee,44
+2026-07-03,Creamy Aren Latte,Coffee,34
+2026-07-03,Americano,Coffee,32
+2026-07-03,Sea Salt,Coffee,28
+2026-07-03,Coklat,Non-Coffee,19
+2026-07-03,Matcha Latte,Non-Coffee,21
+2026-07-04,Supresso,Coffee,28
+2026-07-04,Creamy Aren Latte,Coffee,21
+2026-07-04,Americano,Coffee,22
+2026-07-04,Sea Salt,Coffee,20
+2026-07-04,Coklat,Non-Coffee,19
+2026-07-04,Matcha Latte,Non-Coffee,17
+2026-07-05,Supresso,Coffee,23
+2026-07-05,Creamy Aren Latte,Coffee,22
+2026-07-05,Americano,Coffee,23
+2026-07-05,Sea Salt,Coffee,20
+2026-07-05,Coklat,Non-Coffee,17
+2026-07-05,Matcha Latte,Non-Coffee,27
+2026-07-06,Supresso,Coffee,45
+2026-07-06,Creamy Aren Latte,Coffee,42
+2026-07-06,Americano,Coffee,35
+2026-07-06,Sea Salt,Coffee,29
+2026-07-06,Coklat,Non-Coffee,22
+2026-07-06,Matcha Latte,Non-Coffee,23
+2026-07-07,Supresso,Coffee,40
+2026-07-07,Creamy Aren Latte,Coffee,38
+2026-07-07,Americano,Coffee,30
+2026-07-07,Sea Salt,Coffee,27
+2026-07-07,Coklat,Non-Coffee,31
+2026-07-07,Matcha Latte,Non-Coffee,14
+2026-07-08,Supresso,Coffee,45
+2026-07-08,Creamy Aren Latte,Coffee,33
+2026-07-08,Americano,Coffee,30
+2026-07-08,Sea Salt,Coffee,31
+2026-07-08,Coklat,Non-Coffee,23
+2026-07-08,Matcha Latte,Non-Coffee,17
+2026-07-09,Supresso,Coffee,41
+2026-07-09,Creamy Aren Latte,Coffee,41
+2026-07-09,Americano,Coffee,29
+2026-07-09,Sea Salt,Coffee,28
+2026-07-09,Coklat,Non-Coffee,23
+2026-07-09,Matcha Latte,Non-Coffee,18
+2026-07-10,Supresso,Coffee,51
+2026-07-10,Creamy Aren Latte,Coffee,41
+2026-07-10,Americano,Coffee,25
+2026-07-10,Sea Salt,Coffee,28
+2026-07-10,Coklat,Non-Coffee,20
+2026-07-10,Matcha Latte,Non-Coffee,23
+2026-07-11,Supresso,Coffee,25
+2026-07-11,Creamy Aren Latte,Coffee,25
+2026-07-11,Americano,Coffee,23
+2026-07-11,Sea Salt,Coffee,21
+2026-07-11,Coklat,Non-Coffee,11
+2026-07-11,Matcha Latte,Non-Coffee,12
+2026-07-12,Supresso,Coffee,27
+2026-07-12,Creamy Aren Latte,Coffee,23
+2026-07-12,Americano,Coffee,27
+2026-07-12,Sea Salt,Coffee,19
+2026-07-12,Coklat,Non-Coffee,10
+2026-07-12,Matcha Latte,Non-Coffee,17
+2026-07-13,Supresso,Coffee,51
+2026-07-13,Creamy Aren Latte,Coffee,42
+2026-07-13,Americano,Coffee,27
+2026-07-13,Sea Salt,Coffee,26
+2026-07-13,Coklat,Non-Coffee,27
+2026-07-13,Matcha Latte,Non-Coffee,18
+2026-07-14,Supresso,Coffee,45
+2026-07-14,Creamy Aren Latte,Coffee,41
+2026-07-14,Americano,Coffee,29
+2026-07-14,Sea Salt,Coffee,27
+2026-07-14,Coklat,Non-Coffee,11
+2026-07-14,Matcha Latte,Non-Coffee,17
+2026-07-15,Supresso,Coffee,42
+2026-07-15,Creamy Aren Latte,Coffee,34
+2026-07-15,Americano,Coffee,38
+2026-07-15,Sea Salt,Coffee,22
+2026-07-15,Coklat,Non-Coffee,21
+2026-07-15,Matcha Latte,Non-Coffee,21
+2026-07-16,Supresso,Coffee,48
+2026-07-16,Creamy Aren Latte,Coffee,34
+2026-07-16,Americano,Coffee,36
+2026-07-16,Sea Salt,Coffee,27
+2026-07-16,Coklat,Non-Coffee,19
+2026-07-16,Matcha Latte,Non-Coffee,22
+2026-07-17,Supresso,Coffee,44
+2026-07-17,Creamy Aren Latte,Coffee,37
+2026-07-17,Americano,Coffee,32
+2026-07-17,Sea Salt,Coffee,26
+2026-07-17,Coklat,Non-Coffee,23
+2026-07-17,Matcha Latte,Non-Coffee,23
+2026-07-18,Supresso,Coffee,34
+2026-07-18,Creamy Aren Latte,Coffee,21
+2026-07-18,Americano,Coffee,28
+2026-07-18,Sea Salt,Coffee,11
+2026-07-18,Coklat,Non-Coffee,14
+2026-07-18,Matcha Latte,Non-Coffee,16
+2026-07-19,Supresso,Coffee,29
+2026-07-19,Creamy Aren Latte,Coffee,23
+2026-07-19,Americano,Coffee,20
+2026-07-19,Sea Salt,Coffee,16
+2026-07-19,Coklat,Non-Coffee,13
+2026-07-19,Matcha Latte,Non-Coffee,16
+2026-07-20,Supresso,Coffee,45
+2026-07-20,Creamy Aren Latte,Coffee,36
+2026-07-20,Americano,Coffee,35
+2026-07-20,Sea Salt,Coffee,29
+2026-07-20,Coklat,Non-Coffee,26
+2026-07-20,Matcha Latte,Non-Coffee,23
+2026-07-21,Supresso,Coffee,41
+2026-07-21,Creamy Aren Latte,Coffee,37
+2026-07-21,Americano,Coffee,35
+2026-07-21,Sea Salt,Coffee,30
+2026-07-21,Coklat,Non-Coffee,23
+2026-07-21,Matcha Latte,Non-Coffee,21
+2026-07-22,Supresso,Coffee,48
+2026-07-22,Creamy Aren Latte,Coffee,37
+2026-07-22,Americano,Coffee,34
+2026-07-22,Sea Salt,Coffee,27
+2026-07-22,Coklat,Non-Coffee,22
+2026-07-22,Matcha Latte,Non-Coffee,24
+2026-07-23,Supresso,Coffee,46
+2026-07-23,Creamy Aren Latte,Coffee,42
+2026-07-23,Americano,Coffee,37
+2026-07-23,Sea Salt,Coffee,28
+2026-07-23,Coklat,Non-Coffee,25
+2026-07-23,Matcha Latte,Non-Coffee,20
+2026-07-24,Supresso,Coffee,45
+2026-07-24,Creamy Aren Latte,Coffee,39
+2026-07-24,Americano,Coffee,32
+2026-07-24,Sea Salt,Coffee,30
+2026-07-24,Coklat,Non-Coffee,20
+2026-07-24,Matcha Latte,Non-Coffee,28
+2026-07-25,Supresso,Coffee,25
+2026-07-25,Creamy Aren Latte,Coffee,21
+2026-07-25,Americano,Coffee,25
+2026-07-25,Sea Salt,Coffee,21
+2026-07-25,Coklat,Non-Coffee,17
+2026-07-25,Matcha Latte,Non-Coffee,16
+2026-07-26,Supresso,Coffee,29
+2026-07-26,Creamy Aren Latte,Coffee,22
+2026-07-26,Americano,Coffee,21
+2026-07-26,Sea Salt,Coffee,16
+2026-07-26,Coklat,Non-Coffee,18
+2026-07-26,Matcha Latte,Non-Coffee,13
+2026-07-27,Supresso,Coffee,41
+2026-07-27,Creamy Aren Latte,Coffee,38
+2026-07-27,Americano,Coffee,34
+2026-07-27,Sea Salt,Coffee,26
+2026-07-27,Coklat,Non-Coffee,20
+2026-07-27,Matcha Latte,Non-Coffee,22
+2026-07-28,Supresso,Coffee,45
+2026-07-28,Creamy Aren Latte,Coffee,37
+2026-07-28,Americano,Coffee,31
+2026-07-28,Sea Salt,Coffee,28
+2026-07-28,Coklat,Non-Coffee,18
+2026-07-28,Matcha Latte,Non-Coffee,16
+2026-07-29,Supresso,Coffee,41
+2026-07-29,Creamy Aren Latte,Coffee,38
+2026-07-29,Americano,Coffee,33
+2026-07-29,Sea Salt,Coffee,33
+2026-07-29,Coklat,Non-Coffee,26
+2026-07-29,Matcha Latte,Non-Coffee,20
+2026-07-30,Supresso,Coffee,44
+2026-07-30,Creamy Aren Latte,Coffee,36
+2026-07-30,Americano,Coffee,32
+2026-07-30,Sea Salt,Coffee,27
+2026-07-30,Coklat,Non-Coffee,24
+2026-07-30,Matcha Latte,Non-Coffee,18
+2026-07-31,Supresso,Coffee,46
+2026-07-31,Creamy Aren Latte,Coffee,45
+2026-07-31,Americano,Coffee,32
+2026-07-31,Sea Salt,Coffee,29
+2026-07-31,Coklat,Non-Coffee,25
+2026-07-31,Matcha Latte,Non-Coffee,19
+2026-08-01,Supresso,Coffee,29
+2026-08-01,Creamy Aren Latte,Coffee,26
+2026-08-01,Americano,Coffee,21
+2026-08-01,Sea Salt,Coffee,15
+2026-08-01,Coklat,Non-Coffee,15
+2026-08-01,Matcha Latte,Non-Coffee,15
+2026-08-02,Supresso,Coffee,34
+2026-08-02,Creamy Aren Latte,Coffee,29
+2026-08-02,Americano,Coffee,29
+2026-08-02,Sea Salt,Coffee,15
+2026-08-02,Coklat,Non-Coffee,18
+2026-08-02,Matcha Latte,Non-Coffee,14
+2026-08-03,Supresso,Coffee,52
+2026-08-03,Creamy Aren Latte,Coffee,36
+2026-08-03,Americano,Coffee,29
+2026-08-03,Sea Salt,Coffee,26
+2026-08-03,Coklat,Non-Coffee,16
+2026-08-03,Matcha Latte,Non-Coffee,19
+2026-08-04,Supresso,Coffee,41
+2026-08-04,Creamy Aren Latte,Coffee,40
+2026-08-04,Americano,Coffee,34
+2026-08-04,Sea Salt,Coffee,34
+2026-08-04,Coklat,Non-Coffee,26
+2026-08-04,Matcha Latte,Non-Coffee,19
+2026-08-05,Supresso,Coffee,41
+2026-08-05,Creamy Aren Latte,Coffee,41
+2026-08-05,Americano,Coffee,28
+2026-08-05,Sea Salt,Coffee,34
+2026-08-05,Coklat,Non-Coffee,27
+2026-08-05,Matcha Latte,Non-Coffee,19
+2026-08-06,Supresso,Coffee,38
+2026-08-06,Creamy Aren Latte,Coffee,44
+2026-08-06,Americano,Coffee,32
+2026-08-06,Sea Salt,Coffee,32
+2026-08-06,Coklat,Non-Coffee,18
+2026-08-06,Matcha Latte,Non-Coffee,19
+2026-08-07,Supresso,Coffee,44
+2026-08-07,Creamy Aren Latte,Coffee,40
+2026-08-07,Americano,Coffee,31
+2026-08-07,Sea Salt,Coffee,30
+2026-08-07,Coklat,Non-Coffee,19
+2026-08-07,Matcha Latte,Non-Coffee,20
+2026-08-08,Supresso,Coffee,29
+2026-08-08,Creamy Aren Latte,Coffee,28
+2026-08-08,Americano,Coffee,24
+2026-08-08,Sea Salt,Coffee,14
+2026-08-08,Coklat,Non-Coffee,10
+2026-08-08,Matcha Latte,Non-Coffee,18
+2026-08-09,Supresso,Coffee,30
+2026-08-09,Creamy Aren Latte,Coffee,23
+2026-08-09,Americano,Coffee,27
+2026-08-09,Sea Salt,Coffee,19
+2026-08-09,Coklat,Non-Coffee,19
+2026-08-09,Matcha Latte,Non-Coffee,14
+2026-08-10,Supresso,Coffee,51
+2026-08-10,Creamy Aren Latte,Coffee,46
+2026-08-10,Americano,Coffee,32
+2026-08-10,Sea Salt,Coffee,31
+2026-08-10,Coklat,Non-Coffee,25
+2026-08-10,Matcha Latte,Non-Coffee,26
+2026-08-11,Supresso,Coffee,41
+2026-08-11,Creamy Aren Latte,Coffee,42
+2026-08-11,Americano,Coffee,36
+2026-08-11,Sea Salt,Coffee,22
+2026-08-11,Coklat,Non-Coffee,19
+2026-08-11,Matcha Latte,Non-Coffee,14
+2026-08-12,Supresso,Coffee,43
+2026-08-12,Creamy Aren Latte,Coffee,42
+2026-08-12,Americano,Coffee,38
+2026-08-12,Sea Salt,Coffee,28
+2026-08-12,Coklat,Non-Coffee,29
+2026-08-12,Matcha Latte,Non-Coffee,16
+2026-08-13,Supresso,Coffee,38
+2026-08-13,Creamy Aren Latte,Coffee,39
+2026-08-13,Americano,Coffee,34
+2026-08-13,Sea Salt,Coffee,28
+2026-08-13,Coklat,Non-Coffee,16
+2026-08-13,Matcha Latte,Non-Coffee,21
+2026-08-14,Supresso,Coffee,40
+2026-08-14,Creamy Aren Latte,Coffee,42
+2026-08-14,Americano,Coffee,34
+2026-08-14,Sea Salt,Coffee,25
+2026-08-14,Coklat,Non-Coffee,22
+2026-08-14,Matcha Latte,Non-Coffee,17
+2026-08-15,Supresso,Coffee,29
+2026-08-15,Creamy Aren Latte,Coffee,29
+2026-08-15,Americano,Coffee,18
+2026-08-15,Sea Salt,Coffee,20
+2026-08-15,Coklat,Non-Coffee,13
+2026-08-15,Matcha Latte,Non-Coffee,11
+2026-08-16,Supresso,Coffee,29
+2026-08-16,Creamy Aren Latte,Coffee,22
+2026-08-16,Americano,Coffee,19
+2026-08-16,Sea Salt,Coffee,14
+2026-08-16,Coklat,Non-Coffee,22
+2026-08-16,Matcha Latte,Non-Coffee,14
+2026-08-17,Supresso,Coffee,42
+2026-08-17,Creamy Aren Latte,Coffee,40
+2026-08-17,Americano,Coffee,32
+2026-08-17,Sea Salt,Coffee,27
+2026-08-17,Coklat,Non-Coffee,26
+2026-08-17,Matcha Latte,Non-Coffee,24
+2026-08-18,Supresso,Coffee,43
+2026-08-18,Creamy Aren Latte,Coffee,38
+2026-08-18,Americano,Coffee,32
+2026-08-18,Sea Salt,Coffee,20
+2026-08-18,Coklat,Non-Coffee,18
+2026-08-18,Matcha Latte,Non-Coffee,26
+2026-08-19,Supresso,Coffee,50
+2026-08-19,Creamy Aren Latte,Coffee,39
+2026-08-19,Americano,Coffee,35
+2026-08-19,Sea Salt,Coffee,29
+2026-08-19,Coklat,Non-Coffee,34
+2026-08-19,Matcha Latte,Non-Coffee,25
+2026-08-20,Supresso,Coffee,44
+2026-08-20,Creamy Aren Latte,Coffee,36
+2026-08-20,Americano,Coffee,27
+2026-08-20,Sea Salt,Coffee,29
+2026-08-20,Coklat,Non-Coffee,21
+2026-08-20,Matcha Latte,Non-Coffee,16
+2026-08-21,Supresso,Coffee,42
+2026-08-21,Creamy Aren Latte,Coffee,36
+2026-08-21,Americano,Coffee,39
+2026-08-21,Sea Salt,Coffee,31
+2026-08-21,Coklat,Non-Coffee,23
+2026-08-21,Matcha Latte,Non-Coffee,26
+2026-08-22,Supresso,Coffee,29
+2026-08-22,Creamy Aren Latte,Coffee,23
+2026-08-22,Americano,Coffee,27
+2026-08-22,Sea Salt,Coffee,20
+2026-08-22,Coklat,Non-Coffee,12
+2026-08-22,Matcha Latte,Non-Coffee,13
+2026-08-23,Supresso,Coffee,26
+2026-08-23,Creamy Aren Latte,Coffee,21
+2026-08-23,Americano,Coffee,25
+2026-08-23,Sea Salt,Coffee,25
+2026-08-23,Coklat,Non-Coffee,10
+2026-08-23,Matcha Latte,Non-Coffee,16
+2026-08-24,Supresso,Coffee,42
+2026-08-24,Creamy Aren Latte,Coffee,38
+2026-08-24,Americano,Coffee,31
+2026-08-24,Sea Salt,Coffee,25
+2026-08-24,Coklat,Non-Coffee,24
+2026-08-24,Matcha Latte,Non-Coffee,18
+2026-08-25,Supresso,Coffee,46
+2026-08-25,Creamy Aren Latte,Coffee,40
+2026-08-25,Americano,Coffee,32
+2026-08-25,Sea Salt,Coffee,25
+2026-08-25,Coklat,Non-Coffee,21
+2026-08-25,Matcha Latte,Non-Coffee,24
+2026-08-26,Supresso,Coffee,46
+2026-08-26,Creamy Aren Latte,Coffee,37
+2026-08-26,Americano,Coffee,33
+2026-08-26,Sea Salt,Coffee,31
+2026-08-26,Coklat,Non-Coffee,18
+2026-08-26,Matcha Latte,Non-Coffee,23
+2026-08-27,Supresso,Coffee,42
+2026-08-27,Creamy Aren Latte,Coffee,42
+2026-08-27,Americano,Coffee,30
+2026-08-27,Sea Salt,Coffee,22
+2026-08-27,Coklat,Non-Coffee,18
+2026-08-27,Matcha Latte,Non-Coffee,21
+2026-08-28,Supresso,Coffee,46
+2026-08-28,Creamy Aren Latte,Coffee,37
+2026-08-28,Americano,Coffee,35
+2026-08-28,Sea Salt,Coffee,22
+2026-08-28,Coklat,Non-Coffee,23
+2026-08-28,Matcha Latte,Non-Coffee,17
+2026-08-29,Supresso,Coffee,27
+2026-08-29,Creamy Aren Latte,Coffee,26
+2026-08-29,Americano,Coffee,19
+2026-08-29,Sea Salt,Coffee,17
+2026-08-29,Coklat,Non-Coffee,19
+2026-08-29,Matcha Latte,Non-Coffee,12
+2026-08-30,Supresso,Coffee,32
+2026-08-30,Creamy Aren Latte,Coffee,22
+2026-08-30,Americano,Coffee,23
+2026-08-30,Sea Salt,Coffee,24
+2026-08-30,Coklat,Non-Coffee,7
+2026-08-30,Matcha Latte,Non-Coffee,11
+2026-08-31,Supresso,Coffee,47
+2026-08-31,Creamy Aren Latte,Coffee,39
+2026-08-31,Americano,Coffee,34
+2026-08-31,Sea Salt,Coffee,26
+2026-08-31,Coklat,Non-Coffee,24
+2026-08-31,Matcha Latte,Non-Coffee,21
+2026-09-01,Supresso,Coffee,49
+2026-09-01,Creamy Aren Latte,Coffee,41
+2026-09-01,Americano,Coffee,34
+2026-09-01,Sea Salt,Coffee,27
+2026-09-01,Coklat,Non-Coffee,22
+2026-09-01,Matcha Latte,Non-Coffee,20
+2026-09-02,Supresso,Coffee,46
+2026-09-02,Creamy Aren Latte,Coffee,39
+2026-09-02,Americano,Coffee,34
+2026-09-02,Sea Salt,Coffee,36
+2026-09-02,Coklat,Non-Coffee,27
+2026-09-02,Matcha Latte,Non-Coffee,20
+2026-09-03,Supresso,Coffee,49
+2026-09-03,Creamy Aren Latte,Coffee,39
+2026-09-03,Americano,Coffee,26
+2026-09-03,Sea Salt,Coffee,25
+2026-09-03,Coklat,Non-Coffee,17
+2026-09-03,Matcha Latte,Non-Coffee,20
+2026-09-04,Supresso,Coffee,45
+2026-09-04,Creamy Aren Latte,Coffee,46
+2026-09-04,Americano,Coffee,34
+2026-09-04,Sea Salt,Coffee,28
+2026-09-04,Coklat,Non-Coffee,27
+2026-09-04,Matcha Latte,Non-Coffee,14
+2026-09-05,Supresso,Coffee,30
+2026-09-05,Creamy Aren Latte,Coffee,29
+2026-09-05,Americano,Coffee,17
+2026-09-05,Sea Salt,Coffee,23
+2026-09-05,Coklat,Non-Coffee,17
+2026-09-05,Matcha Latte,Non-Coffee,13
+2026-09-06,Supresso,Coffee,32
+2026-09-06,Creamy Aren Latte,Coffee,34
+2026-09-06,Americano,Coffee,22
+2026-09-06,Sea Salt,Coffee,19
+2026-09-06,Coklat,Non-Coffee,14
+2026-09-06,Matcha Latte,Non-Coffee,11
+2026-09-07,Supresso,Coffee,48
+2026-09-07,Creamy Aren Latte,Coffee,37
+2026-09-07,Americano,Coffee,33
+2026-09-07,Sea Salt,Coffee,27
+2026-09-07,Coklat,Non-Coffee,25
+2026-09-07,Matcha Latte,Non-Coffee,23
+2026-09-08,Supresso,Coffee,49
+2026-09-08,Creamy Aren Latte,Coffee,39
+2026-09-08,Americano,Coffee,32
+2026-09-08,Sea Salt,Coffee,25
+2026-09-08,Coklat,Non-Coffee,22
+2026-09-08,Matcha Latte,Non-Coffee,23
+2026-09-09,Supresso,Coffee,48
+2026-09-09,Creamy Aren Latte,Coffee,37
+2026-09-09,Americano,Coffee,36
+2026-09-09,Sea Salt,Coffee,33
+2026-09-09,Coklat,Non-Coffee,25
+2026-09-09,Matcha Latte,Non-Coffee,28
+2026-09-10,Supresso,Coffee,42
+2026-09-10,Creamy Aren Latte,Coffee,36
+2026-09-10,Americano,Coffee,27
+2026-09-10,Sea Salt,Coffee,34
+2026-09-10,Coklat,Non-Coffee,26
+2026-09-10,Matcha Latte,Non-Coffee,21
+2026-09-11,Supresso,Coffee,46
+2026-09-11,Creamy Aren Latte,Coffee,37
+2026-09-11,Americano,Coffee,42
+2026-09-11,Sea Salt,Coffee,29
+2026-09-11,Coklat,Non-Coffee,24
+2026-09-11,Matcha Latte,Non-Coffee,24
+2026-09-12,Supresso,Coffee,31
+2026-09-12,Creamy Aren Latte,Coffee,27
+2026-09-12,Americano,Coffee,19
+2026-09-12,Sea Salt,Coffee,20
+2026-09-12,Coklat,Non-Coffee,22
+2026-09-12,Matcha Latte,Non-Coffee,19
+2026-09-13,Supresso,Coffee,35
+2026-09-13,Creamy Aren Latte,Coffee,25
+2026-09-13,Americano,Coffee,18
+2026-09-13,Sea Salt,Coffee,18
+2026-09-13,Coklat,Non-Coffee,16
+2026-09-13,Matcha Latte,Non-Coffee,18
+2026-09-14,Supresso,Coffee,39
+2026-09-14,Creamy Aren Latte,Coffee,46
+2026-09-14,Americano,Coffee,33
+2026-09-14,Sea Salt,Coffee,27
+2026-09-14,Coklat,Non-Coffee,20
+2026-09-14,Matcha Latte,Non-Coffee,16
+2026-09-15,Supresso,Coffee,48
+2026-09-15,Creamy Aren Latte,Coffee,41
+2026-09-15,Americano,Coffee,29
+2026-09-15,Sea Salt,Coffee,24
+2026-09-15,Coklat,Non-Coffee,23
+2026-09-15,Matcha Latte,Non-Coffee,27
+2026-09-16,Supresso,Coffee,44
+2026-09-16,Creamy Aren Latte,Coffee,35
+2026-09-16,Americano,Coffee,33
+2026-09-16,Sea Salt,Coffee,28
+2026-09-16,Coklat,Non-Coffee,14
+2026-09-16,Matcha Latte,Non-Coffee,21
+2026-09-17,Supresso,Coffee,45
+2026-09-17,Creamy Aren Latte,Coffee,43
+2026-09-17,Americano,Coffee,40
+2026-09-17,Sea Salt,Coffee,33
+2026-09-17,Coklat,Non-Coffee,23
+2026-09-17,Matcha Latte,Non-Coffee,18
+2026-09-18,Supresso,Coffee,54
+2026-09-18,Creamy Aren Latte,Coffee,41
+2026-09-18,Americano,Coffee,34
+2026-09-18,Sea Salt,Coffee,29
+2026-09-18,Coklat,Non-Coffee,25
+2026-09-18,Matcha Latte,Non-Coffee,21
+2026-09-19,Supresso,Coffee,28
+2026-09-19,Creamy Aren Latte,Coffee,25
+2026-09-19,Americano,Coffee,22
+2026-09-19,Sea Salt,Coffee,17
+2026-09-19,Coklat,Non-Coffee,13
+2026-09-19,Matcha Latte,Non-Coffee,14
+2026-09-20,Supresso,Coffee,29
+2026-09-20,Creamy Aren Latte,Coffee,32
+2026-09-20,Americano,Coffee,13
+2026-09-20,Sea Salt,Coffee,23
+2026-09-20,Coklat,Non-Coffee,20
+2026-09-20,Matcha Latte,Non-Coffee,7
+2026-09-21,Supresso,Coffee,44
+2026-09-21,Creamy Aren Latte,Coffee,39
+2026-09-21,Americano,Coffee,29
+2026-09-21,Sea Salt,Coffee,26
+2026-09-21,Coklat,Non-Coffee,20
+2026-09-21,Matcha Latte,Non-Coffee,28
+2026-09-22,Supresso,Coffee,49
+2026-09-22,Creamy Aren Latte,Coffee,45
+2026-09-22,Americano,Coffee,36
+2026-09-22,Sea Salt,Coffee,25
+2026-09-22,Coklat,Non-Coffee,22
+2026-09-22,Matcha Latte,Non-Coffee,23
+2026-09-23,Supresso,Coffee,41
+2026-09-23,Creamy Aren Latte,Coffee,43
+2026-09-23,Americano,Coffee,33
+2026-09-23,Sea Salt,Coffee,27
+2026-09-23,Coklat,Non-Coffee,26
+2026-09-23,Matcha Latte,Non-Coffee,23
+2026-09-24,Supresso,Coffee,44
+2026-09-24,Creamy Aren Latte,Coffee,45
+2026-09-24,Americano,Coffee,30
+2026-09-24,Sea Salt,Coffee,31
+2026-09-24,Coklat,Non-Coffee,26
+2026-09-24,Matcha Latte,Non-Coffee,21
+2026-09-25,Supresso,Coffee,47
+2026-09-25,Creamy Aren Latte,Coffee,36
+2026-09-25,Americano,Coffee,37
+2026-09-25,Sea Salt,Coffee,28
+2026-09-25,Coklat,Non-Coffee,22
+2026-09-25,Matcha Latte,Non-Coffee,25
+2026-09-26,Supresso,Coffee,27
+2026-09-26,Creamy Aren Latte,Coffee,22
+2026-09-26,Americano,Coffee,17
+2026-09-26,Sea Salt,Coffee,21
+2026-09-26,Coklat,Non-Coffee,11
+2026-09-26,Matcha Latte,Non-Coffee,20
+2026-09-27,Supresso,Coffee,23
+2026-09-27,Creamy Aren Latte,Coffee,33
+2026-09-27,Americano,Coffee,23
+2026-09-27,Sea Salt,Coffee,19
+2026-09-27,Coklat,Non-Coffee,14
+2026-09-27,Matcha Latte,Non-Coffee,16
+2026-09-28,Supresso,Coffee,46
+2026-09-28,Creamy Aren Latte,Coffee,45
+2026-09-28,Americano,Coffee,34
+2026-09-28,Sea Salt,Coffee,29
+2026-09-28,Coklat,Non-Coffee,23
+2026-09-28,Matcha Latte,Non-Coffee,21
+2026-09-29,Supresso,Coffee,47
+2026-09-29,Creamy Aren Latte,Coffee,35
+2026-09-29,Americano,Coffee,29
+2026-09-29,Sea Salt,Coffee,32
+2026-09-29,Coklat,Non-Coffee,25
+2026-09-29,Matcha Latte,Non-Coffee,21
+2026-09-30,Supresso,Coffee,46
+2026-09-30,Creamy Aren Latte,Coffee,42
+2026-09-30,Americano,Coffee,32
+2026-09-30,Sea Salt,Coffee,26
+2026-09-30,Coklat,Non-Coffee,25
+2026-09-30,Matcha Latte,Non-Coffee,18
+2026-10-01,Supresso,Coffee,47
+2026-10-01,Creamy Aren Latte,Coffee,35
+2026-10-01,Americano,Coffee,37
+2026-10-01,Sea Salt,Coffee,31
+2026-10-01,Coklat,Non-Coffee,25
+2026-10-01,Matcha Latte,Non-Coffee,25
+2026-10-02,Supresso,Coffee,52
+2026-10-02,Creamy Aren Latte,Coffee,45
+2026-10-02,Americano,Coffee,27
+2026-10-02,Sea Salt,Coffee,25
+2026-10-02,Coklat,Non-Coffee,22
+2026-10-02,Matcha Latte,Non-Coffee,22
+2026-10-03,Supresso,Coffee,32
+2026-10-03,Creamy Aren Latte,Coffee,24
+2026-10-03,Americano,Coffee,23
+2026-10-03,Sea Salt,Coffee,16
+2026-10-03,Coklat,Non-Coffee,14
+2026-10-03,Matcha Latte,Non-Coffee,9
+2026-10-04,Supresso,Coffee,27
+2026-10-04,Creamy Aren Latte,Coffee,22
+2026-10-04,Americano,Coffee,19
+2026-10-04,Sea Salt,Coffee,23
+2026-10-04,Coklat,Non-Coffee,13
+2026-10-04,Matcha Latte,Non-Coffee,23
+2026-10-05,Supresso,Coffee,48
+2026-10-05,Creamy Aren Latte,Coffee,42
+2026-10-05,Americano,Coffee,31
+2026-10-05,Sea Salt,Coffee,32
+2026-10-05,Coklat,Non-Coffee,22
+2026-10-05,Matcha Latte,Non-Coffee,22
+2026-10-06,Supresso,Coffee,55
+2026-10-06,Creamy Aren Latte,Coffee,41
+2026-10-06,Americano,Coffee,38
+2026-10-06,Sea Salt,Coffee,27
+2026-10-06,Coklat,Non-Coffee,24
+2026-10-06,Matcha Latte,Non-Coffee,28
+2026-10-07,Supresso,Coffee,44
+2026-10-07,Creamy Aren Latte,Coffee,48
+2026-10-07,Americano,Coffee,36
+2026-10-07,Sea Salt,Coffee,27
+2026-10-07,Coklat,Non-Coffee,26
+2026-10-07,Matcha Latte,Non-Coffee,25
+2026-10-08,Supresso,Coffee,48
+2026-10-08,Creamy Aren Latte,Coffee,36
+2026-10-08,Americano,Coffee,31
+2026-10-08,Sea Salt,Coffee,28
+2026-10-08,Coklat,Non-Coffee,24
+2026-10-08,Matcha Latte,Non-Coffee,24
+2026-10-09,Supresso,Coffee,47
+2026-10-09,Creamy Aren Latte,Coffee,37
+2026-10-09,Americano,Coffee,35
+2026-10-09,Sea Salt,Coffee,31
+2026-10-09,Coklat,Non-Coffee,26
+2026-10-09,Matcha Latte,Non-Coffee,26
+2026-10-10,Supresso,Coffee,33
+2026-10-10,Creamy Aren Latte,Coffee,29
+2026-10-10,Americano,Coffee,22
+2026-10-10,Sea Salt,Coffee,13
+2026-10-10,Coklat,Non-Coffee,17
+2026-10-10,Matcha Latte,Non-Coffee,15
+2026-10-11,Supresso,Coffee,31
+2026-10-11,Creamy Aren Latte,Coffee,23
+2026-10-11,Americano,Coffee,19
+2026-10-11,Sea Salt,Coffee,23
+2026-10-11,Coklat,Non-Coffee,16
+2026-10-11,Matcha Latte,Non-Coffee,17
+2026-10-12,Supresso,Coffee,46
+2026-10-12,Creamy Aren Latte,Coffee,41
+2026-10-12,Americano,Coffee,37
+2026-10-12,Sea Salt,Coffee,27
+2026-10-12,Coklat,Non-Coffee,25
+2026-10-12,Matcha Latte,Non-Coffee,20
+2026-10-13,Supresso,Coffee,45
+2026-10-13,Creamy Aren Latte,Coffee,40
+2026-10-13,Americano,Coffee,35
+2026-10-13,Sea Salt,Coffee,28
+2026-10-13,Coklat,Non-Coffee,29
+2026-10-13,Matcha Latte,Non-Coffee,19
+2026-10-14,Supresso,Coffee,46
+2026-10-14,Creamy Aren Latte,Coffee,40
+2026-10-14,Americano,Coffee,39
+2026-10-14,Sea Salt,Coffee,30
+2026-10-14,Coklat,Non-Coffee,28
+2026-10-14,Matcha Latte,Non-Coffee,17
+2026-10-15,Supresso,Coffee,47
+2026-10-15,Creamy Aren Latte,Coffee,45
+2026-10-15,Americano,Coffee,34
+2026-10-15,Sea Salt,Coffee,33
+2026-10-15,Coklat,Non-Coffee,23
+2026-10-15,Matcha Latte,Non-Coffee,27
+2026-10-16,Supresso,Coffee,54
+2026-10-16,Creamy Aren Latte,Coffee,40
+2026-10-16,Americano,Coffee,33
+2026-10-16,Sea Salt,Coffee,34
+2026-10-16,Coklat,Non-Coffee,30
+2026-10-16,Matcha Latte,Non-Coffee,20
+2026-10-17,Supresso,Coffee,29
+2026-10-17,Creamy Aren Latte,Coffee,26
+2026-10-17,Americano,Coffee,18
+2026-10-17,Sea Salt,Coffee,16
+2026-10-17,Coklat,Non-Coffee,12
+2026-10-17,Matcha Latte,Non-Coffee,12
+2026-10-18,Supresso,Coffee,30
+2026-10-18,Creamy Aren Latte,Coffee,28
+2026-10-18,Americano,Coffee,28
+2026-10-18,Sea Salt,Coffee,16
+2026-10-18,Coklat,Non-Coffee,19
+2026-10-18,Matcha Latte,Non-Coffee,14
+2026-10-19,Supresso,Coffee,46
+2026-10-19,Creamy Aren Latte,Coffee,44
+2026-10-19,Americano,Coffee,30
+2026-10-19,Sea Salt,Coffee,31
+2026-10-19,Coklat,Non-Coffee,25
+2026-10-19,Matcha Latte,Non-Coffee,24
+2026-10-20,Supresso,Coffee,48
+2026-10-20,Creamy Aren Latte,Coffee,50
+2026-10-20,Americano,Coffee,32
+2026-10-20,Sea Salt,Coffee,28
+2026-10-20,Coklat,Non-Coffee,22
+2026-10-20,Matcha Latte,Non-Coffee,20
+2026-10-21,Supresso,Coffee,44
+2026-10-21,Creamy Aren Latte,Coffee,46
+2026-10-21,Americano,Coffee,39
+2026-10-21,Sea Salt,Coffee,27
+2026-10-21,Coklat,Non-Coffee,22
+2026-10-21,Matcha Latte,Non-Coffee,24
+2026-10-22,Supresso,Coffee,45
+2026-10-22,Creamy Aren Latte,Coffee,44
+2026-10-22,Americano,Coffee,35
+2026-10-22,Sea Salt,Coffee,24
+2026-10-22,Coklat,Non-Coffee,30
+2026-10-22,Matcha Latte,Non-Coffee,28
+2026-10-23,Supresso,Coffee,44
+2026-10-23,Creamy Aren Latte,Coffee,40
+2026-10-23,Americano,Coffee,35
+2026-10-23,Sea Salt,Coffee,31
+2026-10-23,Coklat,Non-Coffee,27
+2026-10-23,Matcha Latte,Non-Coffee,29
+2026-10-24,Supresso,Coffee,30
+2026-10-24,Creamy Aren Latte,Coffee,25
+2026-10-24,Americano,Coffee,18
+2026-10-24,Sea Salt,Coffee,17
+2026-10-24,Coklat,Non-Coffee,16
+2026-10-24,Matcha Latte,Non-Coffee,21
+2026-10-25,Supresso,Coffee,29
+2026-10-25,Creamy Aren Latte,Coffee,28
+2026-10-25,Americano,Coffee,22
+2026-10-25,Sea Salt,Coffee,23
+2026-10-25,Coklat,Non-Coffee,25
+2026-10-25,Matcha Latte,Non-Coffee,13
+2026-10-26,Supresso,Coffee,45
+2026-10-26,Creamy Aren Latte,Coffee,45
+2026-10-26,Americano,Coffee,37
+2026-10-26,Sea Salt,Coffee,36
+2026-10-26,Coklat,Non-Coffee,27
+2026-10-26,Matcha Latte,Non-Coffee,21
+2026-10-27,Supresso,Coffee,49
+2026-10-27,Creamy Aren Latte,Coffee,46
+2026-10-27,Americano,Coffee,37
+2026-10-27,Sea Salt,Coffee,31
+2026-10-27,Coklat,Non-Coffee,28
+2026-10-27,Matcha Latte,Non-Coffee,26
+2026-10-28,Supresso,Coffee,52
+2026-10-28,Creamy Aren Latte,Coffee,44
+2026-10-28,Americano,Coffee,34
+2026-10-28,Sea Salt,Coffee,30
+2026-10-28,Coklat,Non-Coffee,29
+2026-10-28,Matcha Latte,Non-Coffee,19
+2026-10-29,Supresso,Coffee,48
+2026-10-29,Creamy Aren Latte,Coffee,41
+2026-10-29,Americano,Coffee,35
+2026-10-29,Sea Salt,Coffee,34
+2026-10-29,Coklat,Non-Coffee,25
+2026-10-29,Matcha Latte,Non-Coffee,22
+2026-10-30,Supresso,Coffee,42
+2026-10-30,Creamy Aren Latte,Coffee,45
+2026-10-30,Americano,Coffee,37
+2026-10-30,Sea Salt,Coffee,37
+2026-10-30,Coklat,Non-Coffee,24
+2026-10-30,Matcha Latte,Non-Coffee,23
+2026-10-31,Supresso,Coffee,32
+2026-10-31,Creamy Aren Latte,Coffee,33
+2026-10-31,Americano,Coffee,22
+2026-10-31,Sea Salt,Coffee,20
+2026-10-31,Coklat,Non-Coffee,18
+2026-10-31,Matcha Latte,Non-Coffee,15
+2026-11-01,Supresso,Coffee,29
+2026-11-01,Creamy Aren Latte,Coffee,28
+2026-11-01,Americano,Coffee,26
+2026-11-01,Sea Salt,Coffee,16
+2026-11-01,Coklat,Non-Coffee,17
+2026-11-01,Matcha Latte,Non-Coffee,12
+2026-11-02,Supresso,Coffee,51
+2026-11-02,Creamy Aren Latte,Coffee,37
+2026-11-02,Americano,Coffee,33
+2026-11-02,Sea Salt,Coffee,31
+2026-11-02,Coklat,Non-Coffee,30
+2026-11-02,Matcha Latte,Non-Coffee,22
+2026-11-03,Supresso,Coffee,45
+2026-11-03,Creamy Aren Latte,Coffee,49
+2026-11-03,Americano,Coffee,30
+2026-11-03,Sea Salt,Coffee,22
+2026-11-03,Coklat,Non-Coffee,26
+2026-11-03,Matcha Latte,Non-Coffee,20
+2026-11-04,Supresso,Coffee,43
+2026-11-04,Creamy Aren Latte,Coffee,45
+2026-11-04,Americano,Coffee,35
+2026-11-04,Sea Salt,Coffee,28
+2026-11-04,Coklat,Non-Coffee,20
+2026-11-04,Matcha Latte,Non-Coffee,25
+2026-11-05,Supresso,Coffee,49
+2026-11-05,Creamy Aren Latte,Coffee,42
+2026-11-05,Americano,Coffee,41
+2026-11-05,Sea Salt,Coffee,26
+2026-11-05,Coklat,Non-Coffee,19
+2026-11-05,Matcha Latte,Non-Coffee,20
+2026-11-06,Supresso,Coffee,47
+2026-11-06,Creamy Aren Latte,Coffee,43
+2026-11-06,Americano,Coffee,34
+2026-11-06,Sea Salt,Coffee,31
+2026-11-06,Coklat,Non-Coffee,20
+2026-11-06,Matcha Latte,Non-Coffee,27
+2026-11-07,Supresso,Coffee,31
+2026-11-07,Creamy Aren Latte,Coffee,32
+2026-11-07,Americano,Coffee,24
+2026-11-07,Sea Salt,Coffee,21
+2026-11-07,Coklat,Non-Coffee,18
+2026-11-07,Matcha Latte,Non-Coffee,16
+2026-11-08,Supresso,Coffee,33
+2026-11-08,Creamy Aren Latte,Coffee,32
+2026-11-08,Americano,Coffee,23
+2026-11-08,Sea Salt,Coffee,22
+2026-11-08,Coklat,Non-Coffee,16
+2026-11-08,Matcha Latte,Non-Coffee,20
+2026-11-09,Supresso,Coffee,45
+2026-11-09,Creamy Aren Latte,Coffee,49
+2026-11-09,Americano,Coffee,35
+2026-11-09,Sea Salt,Coffee,25
+2026-11-09,Coklat,Non-Coffee,25
+2026-11-09,Matcha Latte,Non-Coffee,20
+2026-11-10,Supresso,Coffee,50
+2026-11-10,Creamy Aren Latte,Coffee,40
+2026-11-10,Americano,Coffee,33
+2026-11-10,Sea Salt,Coffee,23
+2026-11-10,Coklat,Non-Coffee,23
+2026-11-10,Matcha Latte,Non-Coffee,14
+2026-11-11,Supresso,Coffee,42
+2026-11-11,Creamy Aren Latte,Coffee,45
+2026-11-11,Americano,Coffee,38
+2026-11-11,Sea Salt,Coffee,31
+2026-11-11,Coklat,Non-Coffee,21
+2026-11-11,Matcha Latte,Non-Coffee,22
+2026-11-12,Supresso,Coffee,47
+2026-11-12,Creamy Aren Latte,Coffee,38
+2026-11-12,Americano,Coffee,40
+2026-11-12,Sea Salt,Coffee,33
+2026-11-12,Coklat,Non-Coffee,24
+2026-11-12,Matcha Latte,Non-Coffee,22
+2026-11-13,Supresso,Coffee,48
+2026-11-13,Creamy Aren Latte,Coffee,35
+2026-11-13,Americano,Coffee,34
+2026-11-13,Sea Salt,Coffee,27
+2026-11-13,Coklat,Non-Coffee,21
+2026-11-13,Matcha Latte,Non-Coffee,21
+2026-11-14,Supresso,Coffee,37
+2026-11-14,Creamy Aren Latte,Coffee,30
+2026-11-14,Americano,Coffee,21
+2026-11-14,Sea Salt,Coffee,22
+2026-11-14,Coklat,Non-Coffee,21
+2026-11-14,Matcha Latte,Non-Coffee,18
+2026-11-15,Supresso,Coffee,31
+2026-11-15,Creamy Aren Latte,Coffee,25
+2026-11-15,Americano,Coffee,25
+2026-11-15,Sea Salt,Coffee,21
+2026-11-15,Coklat,Non-Coffee,19
+2026-11-15,Matcha Latte,Non-Coffee,17
+2026-11-16,Supresso,Coffee,51
+2026-11-16,Creamy Aren Latte,Coffee,41
+2026-11-16,Americano,Coffee,40
+2026-11-16,Sea Salt,Coffee,31
+2026-11-16,Coklat,Non-Coffee,32
+2026-11-16,Matcha Latte,Non-Coffee,20
+2026-11-17,Supresso,Coffee,54
+2026-11-17,Creamy Aren Latte,Coffee,43
+2026-11-17,Americano,Coffee,33
+2026-11-17,Sea Salt,Coffee,28
+2026-11-17,Coklat,Non-Coffee,24
+2026-11-17,Matcha Latte,Non-Coffee,24
+2026-11-18,Supresso,Coffee,49
+2026-11-18,Creamy Aren Latte,Coffee,40
+2026-11-18,Americano,Coffee,35
+2026-11-18,Sea Salt,Coffee,37
+2026-11-18,Coklat,Non-Coffee,31
+2026-11-18,Matcha Latte,Non-Coffee,24
+2026-11-19,Supresso,Coffee,48
+2026-11-19,Creamy Aren Latte,Coffee,43
+2026-11-19,Americano,Coffee,37
+2026-11-19,Sea Salt,Coffee,26
+2026-11-19,Coklat,Non-Coffee,24
+2026-11-19,Matcha Latte,Non-Coffee,17
+2026-11-20,Supresso,Coffee,49
+2026-11-20,Creamy Aren Latte,Coffee,45
+2026-11-20,Americano,Coffee,33
+2026-11-20,Sea Salt,Coffee,36
+2026-11-20,Coklat,Non-Coffee,21
+2026-11-20,Matcha Latte,Non-Coffee,17
+2026-11-21,Supresso,Coffee,32
+2026-11-21,Creamy Aren Latte,Coffee,32
+2026-11-21,Americano,Coffee,29
+2026-11-21,Sea Salt,Coffee,18
+2026-11-21,Coklat,Non-Coffee,20
+2026-11-21,Matcha Latte,Non-Coffee,15
+2026-11-22,Supresso,Coffee,31
+2026-11-22,Creamy Aren Latte,Coffee,31
+2026-11-22,Americano,Coffee,25
+2026-11-22,Sea Salt,Coffee,14
+2026-11-22,Coklat,Non-Coffee,22
+2026-11-22,Matcha Latte,Non-Coffee,20
+2026-11-23,Supresso,Coffee,45
+2026-11-23,Creamy Aren Latte,Coffee,44
+2026-11-23,Americano,Coffee,37
+2026-11-23,Sea Salt,Coffee,31
+2026-11-23,Coklat,Non-Coffee,23
+2026-11-23,Matcha Latte,Non-Coffee,20
+2026-11-24,Supresso,Coffee,48
+2026-11-24,Creamy Aren Latte,Coffee,47
+2026-11-24,Americano,Coffee,37
+2026-11-24,Sea Salt,Coffee,29
+2026-11-24,Coklat,Non-Coffee,28
+2026-11-24,Matcha Latte,Non-Coffee,13
+2026-11-25,Supresso,Coffee,52
+2026-11-25,Creamy Aren Latte,Coffee,37
+2026-11-25,Americano,Coffee,34
+2026-11-25,Sea Salt,Coffee,26
+2026-11-25,Coklat,Non-Coffee,21
+2026-11-25,Matcha Latte,Non-Coffee,27
+2026-11-26,Supresso,Coffee,46
+2026-11-26,Creamy Aren Latte,Coffee,44
+2026-11-26,Americano,Coffee,35
+2026-11-26,Sea Salt,Coffee,32
+2026-11-26,Coklat,Non-Coffee,25
+2026-11-26,Matcha Latte,Non-Coffee,18
+2026-11-27,Supresso,Coffee,51
+2026-11-27,Creamy Aren Latte,Coffee,41
+2026-11-27,Americano,Coffee,30
+2026-11-27,Sea Salt,Coffee,29
+2026-11-27,Coklat,Non-Coffee,30
+2026-11-27,Matcha Latte,Non-Coffee,26
+2026-11-28,Supresso,Coffee,30
+2026-11-28,Creamy Aren Latte,Coffee,27
+2026-11-28,Americano,Coffee,22
+2026-11-28,Sea Salt,Coffee,27
+2026-11-28,Coklat,Non-Coffee,18
+2026-11-28,Matcha Latte,Non-Coffee,16
+2026-11-29,Supresso,Coffee,35
+2026-11-29,Creamy Aren Latte,Coffee,29
+2026-11-29,Americano,Coffee,22
+2026-11-29,Sea Salt,Coffee,19
+2026-11-29,Coklat,Non-Coffee,16
+2026-11-29,Matcha Latte,Non-Coffee,15
+2026-11-30,Supresso,Coffee,50
+2026-11-30,Creamy Aren Latte,Coffee,43
+2026-11-30,Americano,Coffee,38
+2026-11-30,Sea Salt,Coffee,30
+2026-11-30,Coklat,Non-Coffee,25
+2026-11-30,Matcha Latte,Non-Coffee,16
