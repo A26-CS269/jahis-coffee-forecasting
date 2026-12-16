@@ -1,5 +1,19 @@
 # Jahis Coffee — Demand Forecasting & Menu Performance API
 
+## Deploy ke Vercel
+
+Proyek ini sudah dilengkapi dengan `api/index.py` dan `vercel.json` untuk deploy FastAPI sebagai serverless function.
+
+1. Push repository ke GitHub/GitLab/Bitbucket.
+2. Import repository tersebut ke Vercel.
+3. Biarkan framework/preset sebagai konfigurasi Python; tidak perlu perintah build khusus.
+4. Deploy, lalu akses `/health` untuk memastikan model berhasil dimuat.
+
+Endpoint utama:
+- `/health`
+- `/forecast?days=7`
+- `/docs`
+
 Repositori ini berisi komponen **Machine Learning (Traditional AI)** dan **REST API Serving** untuk proyek Capstone **Asah 2026 (Tim A26-CS269)** dengan studi kasus UMKM **Jahis Coffee**.
 
 ---
